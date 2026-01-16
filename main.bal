@@ -1,10 +1,12 @@
 import ballerina/graphql;
+import ballerinax/kafka;
 
 listener graphql:Listener graphqlListener = new (8080);
 
 service /news on graphqlListener {
-    resource function get users() returns string {
-        return "hi";
+    resource function get users() returns kafka:TopicPartition[]|error {
+        kafka:TopicPartition[] kafkaTopicpartition = check kafkaConsumer->getTopicPartitions("Users");
+        return kafkaTopicpartition;
 
     }
 
