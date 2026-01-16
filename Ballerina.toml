@@ -1,0 +1,8 @@
+[package]
+org = "sachindu"
+name = "news_alerts"
+version = "0.1.0"
+title = "News Alerts"
+
+[build-options]
+sticky = true
