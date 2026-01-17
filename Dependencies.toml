@@ -327,6 +327,9 @@ dependencies = [
 	{org = "ballerina", name = "lang.int"},
 	{org = "ballerina", name = "time"}
 ]
+modules = [
+	{org = "ballerina", packageName = "uuid", moduleName = "uuid"}
+]
 
 [[package]]
 org = "ballerina"
@@ -399,6 +402,7 @@ name = "news_alerts"
 version = "0.1.0"
 dependencies = [
 	{org = "ballerina", name = "graphql"},
+	{org = "ballerina", name = "uuid"},
 	{org = "ballerinax", name = "kafka"}
 ]
 modules = [
